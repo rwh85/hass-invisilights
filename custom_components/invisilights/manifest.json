@@ -1,0 +1,11 @@
+{
+  "domain": "invisilights",
+  "name": "Invisilights LED Controller",
+  "codeowners": ["@rwh85"],
+  "config_flow": false,
+  "documentation": "https://github.com/rwh85/hass-invisilights",
+  "issue_tracker": "https://github.com/rwh85/hass-invisilights/issues",
+  "requirements": [],
+  "version": "1.0.0",
+  "iot_class": "local_polling"
+}
