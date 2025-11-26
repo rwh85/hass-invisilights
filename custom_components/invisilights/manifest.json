@@ -6,6 +6,6 @@
   "documentation": "https://github.com/rwh85/hass-invisilights",
   "issue_tracker": "https://github.com/rwh85/hass-invisilights/issues",
   "requirements": [],
-  "version": "1.0.0",
+  "version": "1.1.0",
   "iot_class": "local_polling"
 }
